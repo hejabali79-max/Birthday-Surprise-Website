@@ -98,7 +98,7 @@ FINAL_MESSAGE = (
     "can hold.\n\n"
     "No matter how many birthdays come and go, I will always "
     "wish for your smile to stay bright. Happy Birthday, my love.\n\n"
-    "Forever sending you love,\nYour Hejab 💗"
+    "Forever sending you love,\nYour Love 💗"
 )
 
 # -------------------- STREAMLIT CONFIG --------------------
